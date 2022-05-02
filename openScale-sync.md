@@ -12,6 +12,10 @@ _Synchronise your openScale weight data to GoogleFit and/or MQTT._
 * selectable openScale user to synchronize with
 * easy to use graphical user interface
 
+# Privacy
+
+Please read the full privacy policy of the openScale sync app [here](https://github.com/oliexdev/openScale/wiki/openScale-sync-Privacy-Policy).
+
 # License
 
     Copyright (C) 2019 by olie.xdev@googlemail.com All Rights Reserved
